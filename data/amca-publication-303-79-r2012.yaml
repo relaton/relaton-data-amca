@@ -1,0 +1,47 @@
+---
+id: AMCAPublication30379R2012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of Sound Power Level Ratings for Fans
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of Sound Power Level Ratings for Fans
+  type: main
+source:
+- type: src
+  content: https://www.amca.org/publish/publications-and-standards/amca-publications/amca-publication-303-79-(r2012)-application-of-sound-power-level-ratings-for-fans.html
+docidentifier:
+- content: AMCA Publication 303-79 (R2012)
+  type: AMCA
+  primary: true
+date:
+- type: published
+  at: '1979'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Air Movement and Control Association International, Inc.
+    abbreviation:
+      content: AMCA
+    identifier:
+    - type: uri
+      content: https://www.amca.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+ext:
+  doctype:
+    content: publication
+  flavor: amca

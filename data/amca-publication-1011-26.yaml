@@ -1,0 +1,51 @@
+---
+id: AMCAPublication101126
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Certified Ratings Program
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product Rating Manual for Acoustical Duct Silencers
+  type: title-main
+- language: en
+  script: Latn
+  content: Certified Ratings Program - Product Rating Manual for Acoustical Duct Silencers
+  type: main
+source:
+- type: src
+  content: https://www.amca.org/publish/publications-and-standards/program-documents/amca-publication-1011-26-certified-ratings-program-product-rating-manual-for-acoustical-duct-silencers.html
+docidentifier:
+- content: AMCA Publication 1011-26
+  type: AMCA
+  primary: true
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Air Movement and Control Association International, Inc.
+    abbreviation:
+      content: AMCA
+    identifier:
+    - type: uri
+      content: https://www.amca.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: publication
+  flavor: amca

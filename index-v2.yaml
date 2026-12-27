@@ -1,0 +1,264 @@
+---
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '1011'
+    year: '26'
+  :file: data/amca-publication-1011-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '11'
+    year: '25'
+  :file: data/amca-publication-11-25.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '111'
+    year: '13'
+  :file: data/amca-publication-111-13.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '200'
+    year: '95'
+    reaffirmed: '2011'
+  :file: data/amca-publication-200-95-r2011.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '201'
+    year: '23'
+  :file: data/amca-publication-201-23.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '202'
+    year: '26'
+  :file: data/amca-publication-202-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '203'
+    year: '26'
+  :file: data/amca-publication-203-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '204'
+    year: '20'
+  :file: data/ansi-amca-standard-204-20.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '205'
+    year: '19'
+  :file: data/ansi-amca-standard-205-19.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '206'
+    year: '15'
+  :file: data/amca-publication-206-15.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '207'
+    year: '17'
+  :file: data/ansi-amca-standard-207-17.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '208'
+    year: '18'
+  :file: data/ansi-amca-standard-208-18.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '211'
+    year: '26'
+  :file: data/amca-publication-211-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '214'
+    year: '21'
+  :file: data/ansi-amca-standard-214-21.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '220'
+    year: '21'
+  :file: data/ansi-amca-standard-220-21.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '222'
+    year: '26'
+  :file: data/amca-publication-222-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '240'
+    year: '22'
+  :file: data/ansi-amca-standard-240-22.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '250'
+    year: '22'
+  :file: data/ansi-amca-standard-250-22.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '260'
+    year: '20'
+  :file: data/ansi-amca-standard-260-20.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '270'
+    year: '23'
+  :file: data/ansi-amca-standard-270-23.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '280'
+    year: '26'
+  :file: data/ansi-amca-standard-280-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '300'
+    year: '24'
+  :file: data/ansi-amca-standard-300-24.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '301'
+    year: '22'
+  :file: data/ansi-amca-standard-301-22.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '303'
+    year: '79'
+    reaffirmed: '2012'
+  :file: data/amca-publication-303-79-r2012.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '311'
+    year: '26'
+  :file: data/amca-publication-311-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '410'
+    year: '25'
+  :file: data/amca-publication-410-25.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: 500-D
+    year: '26'
+  :file: data/ansi-amca-standard-500-d-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: 500-L
+    year: '26'
+  :file: data/ansi-amca-standard-500-l-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '501'
+    year: '26'
+  :file: data/amca-publication-501-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '502'
+    year: '25'
+  :file: data/amca-publication-502-25.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '511'
+    year: '21'
+    revision: 12-22
+  :file: data/amca-publication-511-21-rev-12-22.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '512'
+    year: '23'
+  :file: data/amca-publication-512-23.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '513'
+    year: '14'
+  :file: data/amca-publication-513-14.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '540'
+    year: '23'
+  :file: data/ansi-amca-standard-540-23.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '550'
+    year: '22'
+  :file: data/ansi-amca-standard-550-22.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '600'
+    year: '26'
+  :file: data/amca-publication-600-26.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '610'
+    year: '25'
+  :file: data/ansi-amca-standard-610-25.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '611'
+    year: '26'
+  :file: data/amca-publication-611-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '801'
+    year: '01'
+    reaffirmed: '2008'
+  :file: data/amca-publication-801-01-r2008.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '802'
+    year: '19'
+  :file: data/amca-publication-802-19.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: AMCA
+    number: '803'
+    year: '26'
+  :file: data/amca-standard-803-26.yaml
+- :id:
+    _type: pubid:amca:publication
+    copublisher: AMCA
+    number: '850'
+    year: '02'
+    reaffirmed: '2011'
+  :file: data/amca-publication-850-02-r2011.yaml
+- :id:
+    _type: pubid:amca:standard
+    copublisher: ANSI/AMCA
+    number: '99'
+    year: '25'
+  :file: data/ansi-amca-standard-99-25.yaml

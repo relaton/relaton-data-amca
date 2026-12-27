@@ -1,0 +1,49 @@
+---
+id: AMCAPublication50126
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Manual for Louvers (being revised as Louver Application Manual
+    and Design Guide)
+  type: title-main
+- language: en
+  script: Latn
+  content: Application Manual for Louvers (being revised as Louver Application Manual
+    and Design Guide)
+  type: main
+source:
+- type: src
+  content: https://www.amca.org/publish/publications-and-standards/amca-publications/amca-publication-501-26-application-manual-for-louvers-(being-revised-as-louver-design-guide-and-application-manual).html
+docidentifier:
+- content: AMCA Publication 501-26
+  type: AMCA
+  primary: true
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Air Movement and Control Association International, Inc.
+    abbreviation:
+      content: AMCA
+    identifier:
+    - type: uri
+      content: https://www.amca.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: publication
+  flavor: amca

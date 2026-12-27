@@ -1,0 +1,49 @@
+---
+id: ANSIAMCAStandard61025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Laboratory Methods of Testing Airflow Measurement Stations for Performance
+    Rating
+  type: title-main
+- language: en
+  script: Latn
+  content: Laboratory Methods of Testing Airflow Measurement Stations for Performance
+    Rating
+  type: main
+source:
+- type: src
+  content: https://www.amca.org/publish/publications-and-standards/amca-standards/amca-standard-610-25-laboratory-methods-of-testing-airflow-measurement-stations-for-performance-rating.html
+docidentifier:
+- content: ANSI/AMCA Standard 610-25
+  type: AMCA
+  primary: true
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Air Movement and Control Association International, Inc.
+    abbreviation:
+      content: AMCA
+    identifier:
+    - type: uri
+      content: https://www.amca.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: amca

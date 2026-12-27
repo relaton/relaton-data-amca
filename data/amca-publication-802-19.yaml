@@ -1,0 +1,47 @@
+---
+id: AMCAPublication80219
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Establishing Performance Using Laboratory Models
+  type: title-main
+- language: en
+  script: Latn
+  content: Establishing Performance Using Laboratory Models
+  type: main
+source:
+- type: src
+  content: https://www.amca.org/publish/publications-and-standards/amca-publications/amca-publication-802-02-(r2011)-establishing-performance-using-laboratory-models.html
+docidentifier:
+- content: AMCA Publication 802-19
+  type: AMCA
+  primary: true
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Air Movement and Control Association International, Inc.
+    abbreviation:
+      content: AMCA
+    identifier:
+    - type: uri
+      content: https://www.amca.org/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: publication
+  flavor: amca

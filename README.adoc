@@ -1,0 +1,44 @@
+= relaton-data-amca
+
+Bibliographic data of the Air Movement and Control Association International (AMCA) publications in Relaton YAML format, for the
+`Relaton::Amca` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+AMCA publishes its catalogue as its own sitemap at https://www.amca.org/sitemap.xml[amca.org]: 46 documents under /publish/publications-and-standards/ at the 2026-12-27 count — the standards, the ANSI-approved standards, the 99-series standards handbook, and the application manuals and program documents it publishes as publications. Each document's page states its designation and title in one heading.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status and the publisher as the source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per the Air Movement and Control Association International (AMCA) document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Amca`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-amca/ and read by
+`Relaton::Amca::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch amca        # crawl into ./
+bundle exec relaton-fetch check amca  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch amca`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.
