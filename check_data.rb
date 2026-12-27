@@ -7,7 +7,7 @@
 #
 #   bundle exec ruby check_data.rb [GLOB]   # default: data/*.{yaml,yml}
 
-require "relaton/asme"
+require "relaton/amca"
 
 path = ARGV.first || "data/*.{yaml,yml}"
 
