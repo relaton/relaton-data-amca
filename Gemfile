@@ -2,12 +2,9 @@
 
 source "https://rubygems.org"
 
-# The the Air Movement and Control Association International (AMCA) flavor lives in the combined `relaton` gem (Relaton::Amca).
-# No release carries it yet: use git main until the next release does, then
-# switch to `gem "relaton", "~> 3.1", ">= 3.1.XX"`.
-gem "relaton",
-    git: "https://github.com/relaton/relaton.git",
-    branch: "main"
+# The Air Movement and Control Association International (AMCA) flavor lives in the combined `relaton` gem (Relaton::Amca).
+# 3.1.69 is the first release that carries it.
+gem "relaton", "~> 3.1", ">= 3.1.69"
 
 # Pubid reads the designations and the index-v2 rows.
 gem "pubid", "~> 2.0", ">= 2.0.99"
