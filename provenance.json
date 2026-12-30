@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-amca",
   "workflow": "Crawler",
-  "run_id": "52617881630",
+  "run_id": "52837732089",
   "run_attempt": "1",
-  "source_revision": "bcb85d79c75bad1de09d42c3e3a6a5c1952f7e48",
+  "source_revision": "aefdb0adf7ba412448457127bd9c6f06eceb568d",
   "crawler": "bundle exec relaton-fetch amca",
-  "crawled_at": "2026-12-29T21:31:41Z"
+  "crawled_at": "2026-12-30T20:54:18Z"
 }
